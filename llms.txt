@@ -1,0 +1,66 @@
+# simulacra-americana
+
+## Summary (the README's opening section, verbatim)
+
+Live at https://simulacraamericana.com
+
+Built by Cameron Feather: https://cameronfeather.com
+
+Started in October 2026 and developed privately before this public release.
+
+A page that replays American presidential elections and reruns them with one
+thing changed: who could vote, who lived where, what people cared about, or
+who was on the ballot.
+
+Every election opens as it happened. A calibrated statistical backbone decides
+the counts and reproduces the certified returns. Synthetic voters, interviewed
+in both worlds, supply only within-person changes and the quotes. Every result
+carries a confidence tier, and `DISCLOSURES.md` records what is assumed rather
+than known.
+
+Read `VALIDITY.md` for what the system can and cannot claim.
+
+Generated from commit `9d9dca9d34d0` (2026-11-28) of github.com/partyhat-ai/simulacra-americana by `scripts/llms_digest.py`, which `.github/workflows/llms-digest.yml` reruns on every push to `main`, so this text matches the code at that commit.
+
+## Start here
+
+- [README](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/README.md): overview
+- [File map](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/MAP.md): all 1135 files with size, line count, description, and which digest part holds each one
+- [Commit history](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/HISTORY.md): 1 commit(s)
+
+## Documentation
+
+- [AGENTS.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/AGENTS.md)
+- [CONTEXT.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/CONTEXT.md)
+- [DISCLOSURES.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/DISCLOSURES.md)
+- [EVAL.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/EVAL.md)
+- [METHOD.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/METHOD.md)
+- [VALIDITY.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/VALIDITY.md)
+- [data/1920/PROVENANCE.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/data/1920/PROVENANCE.md)
+- [docs/DEPLOY.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/docs/DEPLOY.md)
+- [docs/harness/README.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/docs/harness/README.md)
+
+## Full source text (1,930,650 characters, about 482,662 tokens, in 18 part(s))
+
+- [llms/code-1.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-1.md): 10 files, `.dockerignore` to `Dockerfile` (105,365 characters)
+- [llms/code-2.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-2.md): 8 files, `EVAL.md` to `docker/entrypoint.sh` (95,897 characters)
+- [llms/code-3.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-3.md): 25 files, `docs/DEPLOY.md` to `requirements.lock` (106,760 characters)
+- [llms/code-4.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-4.md): 5 files, `scripts/harness/build_corpus.py` to `scripts/harness/build_population_mid.py` (119,537 characters)
+- [llms/code-5.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-5.md): 11 files, `scripts/harness/build_population_modern.py` to `scripts/harness/sessions-report.py` (115,728 characters)
+- [llms/code-6.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-6.md): 17 files, `scripts/held.sh` to `serve/simulacra.test.ts` (92,807 characters)
+- [llms/code-7.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-7.md): 4 files, `serve/simulacra.ts` to `simharness/agent_eval.py` (90,379 characters)
+- [llms/code-8.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-8.md): 7 files, `simharness/agentlayer.py` to `simharness/cohorts.py` (118,164 characters)
+- [llms/code-9.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-9.md): 5 files, `simharness/config.py` to `simharness/geo.py` (94,052 characters)
+- [llms/code-10.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-10.md): 4 files, `simharness/intake.py` to `simharness/pipeline.py` (117,833 characters)
+- [llms/code-11.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-11.md): 7 files, `simharness/profiles.py` to `simharness/run.py` (98,470 characters)
+- [llms/code-12.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-12.md): 10 files, `simharness/scenario.py` to `src/app.html.test.ts` (116,825 characters)
+- [llms/code-13.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-13.md): 22 files, `src/lib/robot/RobotFrame.svelte` to `src/lib/simulacra/InfoPopover.svelte` (118,697 characters)
+- [llms/code-14.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-14.md): 14 files, `src/lib/simulacra/KindChips.svelte` to `src/lib/simulacra/actions.ts` (112,752 characters)
+- [llms/code-15.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-15.md): 13 files, `src/lib/simulacra/api.test.ts` to `src/lib/simulacra/palette.ts` (117,114 characters)
+- [llms/code-16.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-16.md): 11 files, `src/lib/simulacra/places.ts` to `src/lib/simulacra/state.test.ts` (115,891 characters)
+- [llms/code-17.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-17.md): 15 files, `src/lib/simulacra/state.ts` to `svelte.config.js` (96,725 characters)
+- [llms/code-18.md](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/code-18.md): 14 files, `tests/test_agent.py` to `vite.config.ts` (97,654 characters)
+
+## Data
+
+- [Data samples](https://raw.githubusercontent.com/partyhat-ai/simulacra-americana/main/llms/data-samples.md): 920 data files in 8 folder(s), one sample each
