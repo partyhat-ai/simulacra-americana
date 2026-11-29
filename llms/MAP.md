@@ -1,6 +1,6 @@
 # simulacra-americana: file map
 
-Generated from commit `9d9dca9d34d0` (2026-11-28) of github.com/partyhat-ai/simulacra-americana by `scripts/llms_digest.py`, which `.github/workflows/llms-digest.yml` reruns on every push to `main`, so this text matches the code at that commit.
+Generated from commit `49025b171192` (2026-11-28) of github.com/partyhat-ai/simulacra-americana by `scripts/llms_digest.py`, which `.github/workflows/llms-digest.yml` reruns on every push to `main`, so this text matches the code at that commit.
 
 1135 tracked files. 202 are reproduced in full in the `code-N.md` parts; the rest are listed with the reason they are not.
 

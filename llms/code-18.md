@@ -1,6 +1,6 @@
 # simulacra-americana: source and docs, part 18 of 18
 
-Generated from commit `9d9dca9d34d0` (2026-11-28) of github.com/partyhat-ai/simulacra-americana by `scripts/llms_digest.py`, which `.github/workflows/llms-digest.yml` reruns on every push to `main`, so this text matches the code at that commit.
+Generated from commit `49025b171192` (2026-11-28) of github.com/partyhat-ai/simulacra-americana by `scripts/llms_digest.py`, which `.github/workflows/llms-digest.yml` reruns on every push to `main`, so this text matches the code at that commit.
 Files `tests/test_agent.py` to `vite.config.ts`. Lines are numbered as in the repository.
 
 ## `tests/test_agent.py`
